@@ -142,15 +142,15 @@ Progress also prints to the console as each row finishes, and the last line show
 
 | Tested-001 (20 × 11 × 2.5 in) | Tested-002 (66 × 47 × 0.179 in) |
 |---|---|
-| ![Tested-001](docs/images/tested-001.png) | ![Tested-002](docs/images/tested-002.png) |
+| ![Tested-001](docs/Images/tested-001.png) | ![Tested-002](docs/Images/tested-002.png) |
 
 **Successful run:** one model per row, plus a timestamped log
 
-![Successful run](docs/images/success.png)
+![Successful run](docs/Images/success.png)
 
 **Bad row handled:** the failed row is logged and the batch keeps going
 
-![Failed row logged](docs/images/fail.png)
+![Failed row logged](docs/Images/fail.png)
 
 ---
 
