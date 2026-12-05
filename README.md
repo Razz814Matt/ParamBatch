@@ -136,10 +136,21 @@ Progress also prints to the console as each row finishes, and the last line show
 - [ ] Read `.xlsx` directly without a CSV export
 
 ---
-
 ## Screenshots
 
-<!-- Add: template parameters dialog, sample CSV, console run, output folder -->
+**Generated parts:** same template, different sizes from the CSV
+
+| Tested-001 (20 × 11 × 2.5 in) | Tested-002 (66 × 47 × 0.179 in) |
+|---|---|
+| ![Tested-001](docs/images/tested-001.png) | ![Tested-002](docs/images/tested-002.png) |
+
+**Successful run:** one model per row, plus a timestamped log
+
+![Successful run](docs/images/success.png)
+
+**Bad row handled:** the failed row is logged and the batch keeps going
+
+![Failed row logged](docs/images/fail.png)
 
 ---
 
