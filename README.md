@@ -145,5 +145,5 @@ Progress also prints to the console as each row finishes, and the last line show
 
 ## Author
 
-**[Your Name]**: Autodesk automation developer and 3D modeler with 10+ years in Inventor and AutoCAD.
-[LinkedIn](#) · [Portfolio](#)
+Autodesk automation developer and 3D modeler with 10+ years in Inventor and AutoCAD.
+
